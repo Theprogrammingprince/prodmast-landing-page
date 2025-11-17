@@ -221,8 +221,12 @@ body{
 
 /* Tweak for small screens */
 @media (max-width: 768px) {
-    .hero { padding: 40px 0; }
-    #hero-h1 { font-size: 2rem; }
+    .hero { 
+        padding: 40px 0; 
+    }
+    #hero-h1 { 
+        font-size: 
+        2rem; }
     .hero-image { grid-template-columns: repeat(2, 1fr); max-width:600px }
     .cta-hero { flex-direction: column; width:100%; gap:12px }
     .get-started, .try-demo { width:100% }
@@ -238,6 +242,430 @@ body{
     font-weight: 600;
     min-height: 100px;
 }
+
+/* Stats Section */
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 60px 0;
+    width: 100%;
+    align-items: flex-end;
+}
+
+.stat-card {
+    border-radius: 16px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Staggered heights */
+.stat-card-image {
+    min-height: 320px;
+    justify-content: center;
+    background: linear-gradient(135deg, #6ba3d4 0%, #5b93c4 100%);
+    color: white;
+    grid-row: span 1;
+}
+
+.stat-card-blue {
+    min-height: 240px;
+    justify-content: center;
+    background: linear-gradient(135deg, #6ba3d4 0%, #5b93c4 100%);
+    color: white;
+}
+
+.stat-card-dark {
+    min-height: 180px;
+    justify-content: center;
+    background: var(--secondary-color);
+    color: white;
+}
+
+.stat-card-green {
+    min-height: 240px;
+    justify-content: center;
+    background: #c8f7dc;
+    color: #1a4d3a;
+}
+
+.stat-card-darkgreen {
+    min-height: 320px;
+    justify-content: center;
+    background: #1a3a3a;
+    color: white;
+}
+
+.stat-image-placeholder {
+    font-size: 4rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.4;
+    opacity: 0.95;
+}
+
+.stat-sublabel {
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Responsive: stats section */
+@media (max-width: 1200px) {
+    .stats-section {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .stats-section {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        padding: 40px 0;
+    }
+    
+    .stat-card-image {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 640px) {
+    .stats-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 30px 0;
+    }
+    
+    .stat-card {
+        padding: 24px 20px;
+        min-height: 140px !important;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-icon {
+        font-size: 1.8rem;
+    }
+    
+    .stat-image-placeholder {
+        font-size: 2.5rem;
+    }
+}
+
+/* Benefits Section (image left, bullets right) */
+.benefits-section{ padding:80px 0; background: #fff; color:#0f172a }
+.benefits-inner{ max-width:1200px; margin:0 auto }
+.benefits-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:36px; align-items:center }
+.benefits-visual{ display:flex; align-items:center; justify-content:center }
+.visual-card{ background: #f3faf7; padding:28px; border-radius:16px; width:100%; max-width:520px; box-shadow: 0 8px 20px rgba(11,22,25,0.04) }
+.visual-graph{ height:320px; display:flex; align-items:center; justify-content:center }
+.mini-card{ background:#fff; padding:18px 22px; border-radius:12px; box-shadow:0 6px 18px rgba(11,22,25,0.06); text-align:left }
+.mini-card strong{ display:block; font-size:1.4rem; color:var(--primary-text-color); margin-top:6px }
+
+.benefits-list h2{ font-size:1.4rem; margin-bottom:8px }
+.benefits-sub{ color:#6b7575; margin-bottom:20px }
+.benefits-items{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:18px }
+.benefits-items li strong{ display:block; font-weight:700; margin-bottom:6px }
+.benefits-items li p{ margin:0; color:#606a6a }
+
+@media (max-width: 900px){ .benefits-grid{ grid-template-columns: 1fr; } .visual-graph{ height:220px } }
+
+/* Pricing Section */
+.pricing-section{
+    background: #1a1f23;
+    color: #e6f2f2;
+    padding: 80px 0;
+}
+
+/* Integrations Section */
+.integrations-section{ padding:80px 0; background:#ffffff }
+.integrations-inner{ max-width:1200px; margin:0 auto }
+.integrations-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:30px; align-items:center }
+.integrations-text h2{ font-size:1.6rem; margin-bottom:12px; color:var(--primary-text-color) }
+.integrations-text p{ color:#6b7575; margin-bottom:20px }
+.integrations-cta{ background:var(--color-primary); color:var(--secondary-color); padding:10px 18px; border-radius:20px; border:none }
+
+.integrations-visual{ display:flex; align-items:center; justify-content:center }
+.visual-bg{ background:#eafae9; border-radius:12px; padding:28px; width:100%; max-width:520px }
+.orbit{ position:relative; width:420px; height:260px; margin:0 auto }
+.orbit .center-dot{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:8px; height:8px; background:#fff; border-radius:50%; box-shadow:0 0 0 6px rgba(0,0,0,0.03) }
+.orbit .icon{ position:absolute; width:44px; height:44px; border-radius:10px; background:#fff; display:flex; align-items:center; justify-content:center; box-shadow: 0 6px 18px rgba(11,22,25,0.06); font-weight:700 }
+.orbit .icon-1{ left:10%; top:18% }
+.orbit .icon-2{ left:28%; top:6% }
+.orbit .icon-3{ left:50%; top:4% }
+.orbit .icon-4{ left:72%; top:8% }
+.orbit .icon-5{ left:88%; top:24% }
+.orbit .icon-6{ left:86%; top:62% }
+.orbit .icon-7{ left:68%; top:82% }
+.orbit .icon-8{ left:34%; top:86% }
+
+@media (max-width: 900px){
+    .integrations-grid{ grid-template-columns: 1fr; gap:20px }
+    .orbit{ width:320px; height:200px }
+    .visual-bg{ padding:18px }
+}
+
+
+.pricing-header{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pricing-header h2{
+    font-size: 1.8rem;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.pricing-header p{
+    color: #9ca3a3;
+    font-size: 0.95rem;
+}
+
+.pricing-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 32px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pricing-card{
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 32px;
+    color: #e6f2f2;
+}
+
+.pricing-card h3{
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.plan-desc{
+    font-size: 0.9rem;
+    color: #a9c1c1;
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.plan-price{
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+.amount{
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.period{
+    font-size: 0.9rem;
+    color: #9ca3a3;
+}
+
+.plan-btn{
+    width: 100%;
+    padding: 12px 16px;
+    background: transparent;
+    color: #e6f2f2;
+    border: 1px solid #6b7575;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 24px;
+    transition: all 0.2s ease;
+}
+
+.plan-btn:hover{
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #9ca3a3;
+}
+
+.features-label{
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #9ca3a3;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.features-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.features-list li{
+    font-size: 0.9rem;
+    color: #a9c1c1;
+    padding-left: 20px;
+    position: relative;
+}
+
+.features-list li:before{
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #5fb37f;
+    font-weight: bold;
+}
+
+/* Featured Professional Card */
+.pricing-card-featured{
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #0f3b3b 0%, #1a5a5a 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.pricing-card-featured h3{
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.pricing-card-featured .plan-desc{
+    margin-bottom: 28px;
+}
+
+.plan-btn-featured{
+    width: auto;
+    padding: 12px 32px;
+    background: #c8f7dc;
+    color: #0f3b3b;
+    border: none;
+    font-weight: 700;
+    margin: 0 auto;
+    display: block;
+}
+
+.plan-btn-featured:hover{
+    background: #b3f0cc;
+}
+
+/* Responsive Pricing */
+@media (max-width: 768px){
+    .pricing-section{ padding: 40px 0; }
+    .pricing-header h2{ font-size: 1.4rem; }
+    .pricing-grid{ grid-template-columns: 1fr; gap: 16px; }
+    .pricing-card-featured{ grid-column: 1; }
+}
+
+
+/* Services Section */
+.services-wrap{
+    background:#0f3b3b; /* dark teal */
+    padding:80px 0;
+    color: #e6f2f2;
+}
+.services-header{
+     text-align:center; 
+     max-width:880px; 
+     margin:0 auto 36px auto;
+}
+.services-header h2{ 
+    color:#e6f2f2; 
+    font-size:1.6rem; 
+    margin-bottom:8px;
+}
+.services-header p{ 
+    color: #bcd5d5; 
+    margin:0;
+}
+
+.services-grid{ 
+    display:grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap:20px; 
+    max-width:1200px; 
+    margin:30px auto 0;
+}
+.service-card{ 
+    background: rgba(255,255,255,0.03); 
+    border-radius:12px; 
+    padding:24px; 
+    min-height:160px; 
+    position:relative; 
+    overflow:hidden;
+}
+
+.service-card .card-top{ 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:flex-start;
+}
+
+.card-icon{ 
+    font-size:1.4rem; 
+    opacity:0.95;
+}
+
+.card-arrow{ 
+    font-size:1rem; 
+    color:rgba(255,255,255,0.6);
+}
+.service-card h3{ 
+    color:#eaf6f6; 
+    margin:14px 0 8px 0; 
+    font-size:1.02rem;
+}
+.service-card p{ 
+    color:#a9c1c1; 
+    font-size:0.95rem; 
+    margin:0;
+}
+.service-card:hover{ 
+    transform:translateY(-6px); 
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+@media (max-width: 1024px){ .services-grid{ grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px){ .services-grid{ grid-template-columns: 1fr; } .services-wrap{ padding:40px 0 } }
 
 /* Responsive: hero section stack on mobile */
 @media (max-width: 768px) {
